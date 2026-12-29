@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f2">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <title>隐私政策 · 发量微观</title>
+  <link rel="stylesheet" href="../apps/doc.css">
+</head>
+<body>
+  <main class="doc-page">
+    <header class="doc-head">
+      <a class="doc-brand" href="../apps/index.html">发量微观</a>
+      <span class="doc-kicker">隐私</span>
+    </header>
+
+    <p class="doc-label">隐私 / PRIVACY</p>
+    <h1>发量微观 · 隐私政策</h1>
+    <p class="doc-meta">生效 2026 年 12 月 29 日 · 适用产品：发量微观（应用标识 com.maofa.faliang）</p>
+
+    <p class="doc-lede">发量微观是一款本地记录工具，用于在同一拍摄位置记录头皮区域深色像素占比的变化趋势。本政策说明 App 实际处理哪些数据、数据存放在哪里、以及你可以如何删除它们。</p>
+
+    <div class="doc-card">
+      <p><strong>一句话版本：</strong>照片和记录留在这台设备上。开发者不收集、不上传、不出售这些内容。App 不要求注册账号。</p>
+    </div>
+
+    <h2>一、App 处理哪些数据</h2>
+    <ul>
+      <li><strong>相机拍摄的照片</strong>：仅在你主动拍摄时由系统相机产生。</li>
+      <li><strong>你从相册选择的照片</strong>：仅在你主动选择时读取你选中的那一张；App 不会扫描或读取相册中的其他照片。</li>
+      <li><strong>记录信息</strong>：记录日期、覆盖率数值、分析区域坐标、测量质量等级、同组照片的覆盖率极差、你填写的备注。</li>
+      <li><strong>拍摄基准与配准模板</strong>：基准照片路径、缩略灰度签名、配准用的低分辨率灰度数值与区域坐标，用于后续拍摄自动对齐。</li>
+      <li><strong>干预时间线</strong>：你主动填写的干预名称与开始日期。</li>
+      <li><strong>设置</strong>：发色模式、覆盖层透明度、语音引导开关、是否完成首次引导。</li>
+    </ul>
+    <p>App 不收集姓名、手机号、身份证号、精确位置、通讯录、剪贴板内容或广告标识符，不要求注册账号，也不通过照片推断你的年龄、性别或身份。</p>
+
+    <h2>二、数据存放在哪里</h2>
+    <p>上述数据全部保存在这台设备的 App 私有目录内：照片文件存放于 App 的 Document 目录，记录与参数存放于本地 SQLite 数据库。App 自身<strong>不发起任何网络请求</strong>，不接入广告、统计、崩溃上报或推送 SDK，也不把照片用于训练任何模型。</p>
+    <p>拍摄与分析过程中会产生少量临时文件（如压缩中间图、取景快照）。正常流程结束时 App 会主动删除这些临时文件；若流程被强制中断，残留文件位于系统缓存目录，由操作系统按缓存策略回收。</p>
+    <p>你可以在设置页主动导出备份：App 会在本地生成一个 <code>.zip</code> 压缩包（包含记录、照片、干预时间线、拍摄基准、配准模板与设置），然后打开系统分享面板，由你决定存到「文件」或发送到哪里。App 不会自行上传这个压缩包；分享结束后会删除缓存中的副本。导入时，App 只读取你在系统文件选择器中选中的那一个 <code>.zip</code>，不会扫描或读取其他文件。备份包内含照片，请像对待原始照片一样妥善保管。</p>
+
+    <div class="doc-card warn">
+      <p><strong>关于系统级备份</strong></p>
+      <p>iOS 端已将照片目录与数据库标记为不参与系统备份。因此这些数据不会进入 iCloud 备份。换机时请使用设置页的「导出备份」，在新机「导入备份」恢复。</p>
+    </div>
+
+    <h2>三、权限用途</h2>
+    <ul>
+      <li><strong>相机</strong>：仅用于拍摄头顶照片。App 不录制视频，不录音，不使用麦克风。</li>
+      <li><strong>相册（仅读取所选照片）</strong>：仅用于选择你已有的头皮照片。App 不会写入、修改或删除你的相册。</li>
+      <li><strong>语音合成</strong>：拍摄引导使用系统语音合成朗读固定提示语，App 不录音、不采集声音。</li>
+      <li><strong>文件选择与系统分享</strong>：导出备份时通过系统分享面板由你选择保存位置；导入备份时只读取你在系统文件选择器中选中的一个 <code>.zip</code>，不扫描其他文件。</li>
+    </ul>
+
+    <h2>四、数据共享与跨境传输</h2>
+    <p>App 不向任何第三方共享、出售或转让你的数据，也不进行跨境传输。你在对比页点击“复制这条结论”时，结论文本会写入系统剪贴板，由你自行决定粘贴到哪里；该操作不包含照片。</p>
+
+    <h2>五、保存期限与删除方式</h2>
+    <ul>
+      <li>记录：在记录页删除某条记录时，App 会同时删除对应的照片文件。</li>
+      <li>拍摄基准：在设置页“清除基准”后，不再被任何记录或配准模板引用的基准照片会被删除。</li>
+      <li>全部数据：卸载 App 即删除 App 私有目录内的全部记录、照片与设置。</li>
+    </ul>
+
+    <h2>六、未成年人</h2>
+    <p>本 App 不面向儿童设计，不收集任何可识别个人身份的信息。未成年人应在监护人知情的情况下使用。</p>
+
+    <h2>七、医疗声明</h2>
+    <p>发量微观是记录工具，不是医疗器械，不提供诊断、治疗建议或疗效评估。覆盖率表示同一分析区域内深色像素的占比趋势，不是毛囊数量，也不代表真实发量。如有脱发困扰，请咨询皮肤科医生。</p>
+
+    <h2>八、本说明页</h2>
+    <p>你打开本隐私政策页面时，访问的是 GitHub Pages 托管的静态网页。该托管服务可能按 GitHub 的规则记录常规访问日志。这与发量微观 App 本身是否收集数据无关。</p>
+
+    <h2>九、政策更新与联系方式</h2>
+    <p>本政策由开发者 daki chou 发布。本政策如有更新，将在本页展示最新版本。对本政策或数据处理有疑问，请联系：<a href="mailto:hellodaki@sina.cn">hellodaki@sina.cn</a>。</p>
+    <p>使用问题见<a href="support.html">技术支持页</a>。</p>
+    <p class="doc-meta">生效日期：2026 年 12 月 29 日</p>
+
+    <footer class="doc-foot">
+      发量微观 · 本地记录 · 没有账号<br>
+      <a href="support.html">支持</a> · <a href="../apps/index.html">全部说明页</a>
+    </footer>
+  </main>
+</body>
+</html>
